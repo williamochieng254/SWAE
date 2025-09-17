@@ -1,13 +1,11 @@
 <?php
 
-
-
 //Load Composer's autoloader (created by composer, not included with PHPMailer)
 require 'Plugins/PHPMailer/vendor/autoload.php';
 require 'conf.php';
 
 // autoload classes from specified directories
-$directory = ["Forms", "Globals", "Layouts"];
+$directory = ["Forms", "Global", "Layouts"];
 
 spl_autoload_register(function ($class_name) use ($directory) {
     foreach ($directory as $dir) {
